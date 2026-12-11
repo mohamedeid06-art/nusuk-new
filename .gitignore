@@ -1,31 +1,19 @@
-# Dependencies & Build
-node_modules/
-dist/
-dist-ssr/
-
-# Environment & Secrets
+# أسرار وإعدادات محلية — ممنوع ترتفع
 .env
-.env.local
-.env.*.local
-!.env.example
 
-# Runtime State, Logs & Failure Artifacts
+# داتا المعتمرين وقاعدة البيانات واللوجات ولقطات الشاشة — بتفضل على الجهاز بس
+data/
 nusuk_state.json
-nusuk_state.json.tmp
-*.log
-fail_shots/
-booking_shots/
+*.db
+*.db-wal
+*.db-shm
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
+# نسخ احتياطية قديمة (فيها بيانات حساسة)
+legacy/
+index (7).html
+
+# بيئة بايثون وملفات مؤقتة
 .venv/
-venv/
-ENV/
-
-# Editors & OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+__pycache__/
+*.pyc
+.claude/
